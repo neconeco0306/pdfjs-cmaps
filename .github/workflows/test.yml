@@ -1,0 +1,57 @@
+name: test
+on:
+  push:
+  schedule:
+    - cron: '23 4 * * 1' # PDF.js changes how it asks for the maps now and then
+permissions:
+  contents: read
+jobs:
+  node:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: [22, 24]
+        app: [node, unpdf]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v7
+        with: { node-version: '${{ matrix.node }}' }
+      - run: npm pack
+      - run: npm install --ignore-scripts --no-audit --no-fund
+        working-directory: test/${{ matrix.app }}
+      - name: Get the development version of PDF.js
+        if: matrix.app == 'node'
+        shell: bash
+        run: mkdir -p test/node/dev && cd test/node/dev && for f in pdf pdf.worker; do curl -sSfo $f.mjs https://mozilla.github.io/pdf.js/legacy/build/$f.mjs || curl -sSfo $f.mjs https://mozilla.github.io/pdf.js/build/$f.mjs; done
+      - run: npm test
+        working-directory: test/${{ matrix.app }}
+      - run: npm run types
+        if: matrix.app == 'node'
+        working-directory: test/node
+  web:
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [browser, next]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm pack
+      - run: npm install --ignore-scripts --no-audit --no-fund
+        working-directory: test/${{ matrix.app }}
+      - run: npx playwright install --with-deps chromium firefox webkit
+        if: matrix.app == 'browser'
+        working-directory: test/browser
+      - run: npm test
+        working-directory: test/${{ matrix.app }}
+      - uses: actions/upload-artifact@v7
+        if: always() && matrix.app == 'browser'
+        with: { name: shots, path: test/browser/out, retention-days: 7 }

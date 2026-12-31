@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "next build && node --test" },
+  "dependencies": {
+    "next": "16.5.3",
+    "pdfjs-cmaps": "file:../../pdfjs-cmaps-1.0.0.tgz",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "unpdf": "3.1.1"
+  }
+}

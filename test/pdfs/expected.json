@@ -1,0 +1,74 @@
+{
+ "ja-90ms-RKSJ-H": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "90ms-RKSJ-H"
+ },
+ "ja-90msp-RKSJ-H": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "90msp-RKSJ-H"
+ },
+ "ja-90ms-RKSJ-V": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "90ms-RKSJ-V"
+ },
+ "ja-EUC-H": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "EUC-H"
+ },
+ "ja-H": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "H"
+ },
+ "ja-UniJIS-UCS2-H": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "UniJIS-UCS2-H"
+ },
+ "ja-UniJIS-UTF16-H": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "UniJIS-UTF16-H"
+ },
+ "nonstandard-ja-Identity-H": {
+  "text": "せいきゅうしょ カタカナ",
+  "encoding": "Identity-H"
+ },
+ "zh-GBK-EUC-H": {
+  "text": "发票 合计金额 有限公司",
+  "encoding": "GBK-EUC-H"
+ },
+ "zh-GB-EUC-H": {
+  "text": "发票 合计金额 有限公司",
+  "encoding": "GB-EUC-H"
+ },
+ "zh-UniGB-UCS2-H": {
+  "text": "发票 合计金额 有限公司",
+  "encoding": "UniGB-UCS2-H"
+ },
+ "zh-UniGB-UTF16-H": {
+  "text": "发票 合计金额 有限公司",
+  "encoding": "UniGB-UTF16-H"
+ },
+ "zh-ETen-B5-H": {
+  "text": "發票 合計金額 有限公司",
+  "encoding": "ETen-B5-H"
+ },
+ "zh-UniCNS-UTF16-H": {
+  "text": "發票 合計金額 有限公司",
+  "encoding": "UniCNS-UTF16-H"
+ },
+ "ko-KSCms-UHC-H": {
+  "text": "청구서 합계 금액",
+  "encoding": "KSCms-UHC-H"
+ },
+ "ko-KSC-EUC-H": {
+  "text": "청구서 합계 금액",
+  "encoding": "KSC-EUC-H"
+ },
+ "ko-UniKS-UTF16-H": {
+  "text": "청구서 합계 금액",
+  "encoding": "UniKS-UTF16-H"
+ },
+ "control": {
+  "text": "請求書 合計金額 株式会社",
+  "encoding": "Identity-H"
+ }
+}

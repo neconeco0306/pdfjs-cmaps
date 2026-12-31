@@ -1,0 +1,14 @@
+{
+  "name": "pdfjs-cmaps",
+  "version": "1.0.0",
+  "description": "The character maps PDF.js needs for Chinese, Japanese and Korean PDFs, as an import instead of a folder of files",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" }, "./package.json": "./package.json" },
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "data", "LICENSE-CMAPS"],
+  "sideEffects": false,
+  "keywords": ["pdfjs", "pdf.js", "pdfjs-dist", "unpdf", "pdf-parse", "cmap", "cMapUrl", "cjk", "chinese", "japanese", "korean", "pdf", "rag"],
+  "author": "neconeco0306",
+  "repository": { "type": "git", "url": "git+https://github.com/neconeco0306/pdfjs-cmaps.git" },
+  "license": "MIT AND BSD-3-Clause"
+}

@@ -1,0 +1,9 @@
+node_modules/
+package-lock.json
+*.tgz
+out/
+dist/
+test/node/dev/
+test/browser/public/
+test-results/
+.next/

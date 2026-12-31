@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "miniflare": "4.20260730.0",
+    "pdfjs-cmaps": "file:../../pdfjs-cmaps-1.0.0.tgz",
+    "unpdf": "3.1.1",
+    "unpdf2": "npm:unpdf@2.2.3"
+  }
+}
