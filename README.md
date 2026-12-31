@@ -9,7 +9,7 @@ Total 12,800
 The maps come with `pdfjs-dist` as a folder of 168 files, and you tell PDF.js where that folder is (`cMapUrl`). If that works for you, you do not need this package. It is for programs where the folder gets lost: bundled servers, single-file workers, Cloudflare Workers, Electron, browser apps. Here the maps are JavaScript modules, so your bundler takes them along.
 
 ```
-npm install https://github.com/neconeco0306/pdfjs-cmaps/releases/download/v1.0.0/pdfjs-cmaps-1.0.0.tgz
+npm install pdfjs-cmaps
 ```
 
 ## Use
